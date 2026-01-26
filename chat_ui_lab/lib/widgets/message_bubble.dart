@@ -19,8 +19,8 @@ class MessageBubble extends StatelessWidget{
         padding: EdgeInsets.all(12),
         decoration: BoxDecoration(
           color: message.isUserMessage
-              ? Colors.blue [100]
-              : Colors.grey [200],
+              ? Colors.deepPurple[300]        // User: Brighter blue
+              : Colors.pink[100],      // AI: Green (Gemini!)
           borderRadius: BorderRadius.circular(18),
         ),
         child: Text(message.text,style: TextStyle(fontSize: 16)),
